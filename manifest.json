@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "BasketWise for Al Fateh",
+  "version": "1.0.0",
+  "description": "Parse your grocery list and find the best prices while shopping on Al Fateh's website.",
+  "permissions": [
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://alfatah.pk/*",
+        "*://*.alfatah.pk/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "http://localhost:5000/*",
+    "https://your-deployed-backend.railway.app/*"
+  ]
+}

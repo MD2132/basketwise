@@ -1,0 +1,24 @@
+{
+  "name": "basketwise-backend",
+  "version": "1.0.0",
+  "description": "AI-powered smart grocery aggregator backend API",
+  "main": "basketwise-backend.js",
+  "scripts": {
+    "start": "node basketwise-backend.js",
+    "dev": "nodemon basketwise-backend.js"
+  },
+  "keywords": [
+    "grocery",
+    "price-comparison",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
